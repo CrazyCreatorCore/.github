@@ -13,7 +13,7 @@ All apps share one calm, Apple-style look.
 | | App | What it is |
 |---|---|---|
 | 🏠 | **CrazyHome** | Dashboard for the whole house in Home Assistant |
-| 🖨️ | **CrazyPrinter** | Home Assistant integration for a Duet 3 tool changer |
+| 🖨️ | **CrazyPrinter** | Home Assistant integration for 3D printers (Duet so far, more to come) |
 | 🌡️ | **[CrazyClimate](https://github.com/CrazyCreator13/CrazyClimate)** | Heating schedules for any thermostat in Home Assistant (public) |
 | 🧩 | **CrazySlice** | macOS slicer with built-in printer control |
 | 🎨 | **CrazyStyle** | Shared stylesheet of all Crazy apps |

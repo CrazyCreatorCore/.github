@@ -12,7 +12,7 @@ Hier entstehen die **Crazy-Apps** von CrazyCreator: eigene Erweiterungen für Ho
 | | App | Worum es geht |
 |---|---|---|
 | 🏠 | **CrazyHome** | Dashboard für das ganze Haus in Home Assistant |
-| 🖨️ | **CrazyPrinter** | Home-Assistant-Integration für einen Duet-3-Werkzeugwechsler |
+| 🖨️ | **CrazyPrinter** | Home-Assistant-Integration für 3D-Drucker (bisher Duet, weitere folgen) |
 | 🌡️ | **[CrazyClimate](https://github.com/CrazyCreator13/CrazyClimate)** | Heizpläne für jedes Thermostat in Home Assistant (öffentlich) |
 | 🧩 | **CrazySlice** | Slicer für macOS mit eingebauter Druckersteuerung |
 | 🎨 | **CrazyStyle** | Gemeinsames Stylesheet aller Crazy-Apps |
