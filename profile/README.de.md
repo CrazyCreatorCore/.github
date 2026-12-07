@@ -1,9 +1,6 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CrazyCreatorCore/.github/main/profile/assets/logo.png" width="160" alt="CrazyCreatorCore logo">
+  <img src="https://raw.githubusercontent.com/CrazyCreatorCore/.github/main/profile/assets/banner.png" width="100%" alt="CrazyCreatorCore – Crazy ideas. Solid core.">
 </p>
-
-<h1 align="center">CrazyCreatorCore</h1>
-<p align="center"><b>Verrückte Ideen. Solider Kern.</b></p>
 <p align="center"><a href="https://github.com/CrazyCreatorCore">🇬🇧 English</a> · 🇩🇪 Deutsch</p>
 
 ### 👋 Willkommen!
