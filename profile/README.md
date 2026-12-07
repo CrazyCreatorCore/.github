@@ -1,6 +1,14 @@
-# CrazyCreatorCore
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CrazyCreatorCore/.github/main/profile/assets/logo.png" width="160" alt="CrazyCreatorCore logo">
+</p>
 
-**🇬🇧 English** · [🇩🇪 Deutsch](https://github.com/CrazyCreatorCore/.github/blob/main/profile/README.de.md)
+<h1 align="center">CrazyCreatorCore</h1>
+<p align="center"><b>Crazy ideas. Solid core.</b></p>
+<p align="center">🇬🇧 English · <a href="https://github.com/CrazyCreatorCore/.github/blob/main/profile/README.de.md">🇩🇪 Deutsch</a></p>
+
+### 👋 Welcome!
+
+Glad you found your way here. This is where I build the things I wish existed – for my smart home, my 3D printers and my camper van. Have a look around!
 
 Home of the **Crazy apps** by CrazyCreator: custom extensions for Home Assistant, 3D printing and a camper van build.
 All apps share one calm, Apple-style look.
